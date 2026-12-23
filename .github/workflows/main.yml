@@ -32,3 +32,8 @@ jobs:
         with:
           name: built-mod-jar
           path: build/libs/*.jar
+      - name: Upload built JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: pcapi-1.0.27
+          path: build/libs/*.jar
