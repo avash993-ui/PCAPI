@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pcapi"
+version="1.0.0"
+displayName="Paper Connect API (PCAPI)"
+description="Paper/Bukkit compatibility bridge, isolated plugin folder loader, and shim layer."
+
+[[dependencies.pcapi]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
